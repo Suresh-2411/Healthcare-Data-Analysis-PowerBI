@@ -69,7 +69,7 @@ This project focuses on analyzing historical product sales quantities, customer 
 
 **Dashboard Preview**
 **1.Healthcare Products Analytics**
-![Healthcare Products Analytics](Images/Heathcare-overview.png)
+![Healthcare Products Analytics](Images/Healthcare-overview.png)
 
 **2.Products And Customer Analytics**
 ![Products And Customer Analytics](Images/Product-analysis.png)
