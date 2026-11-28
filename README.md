@@ -82,6 +82,3 @@ This project focuses on analyzing historical product sales quantities, customer 
 **Suresh Kumar A**
 
 
----
-
-⭐ If you find this project useful, feel free to star the repository!
