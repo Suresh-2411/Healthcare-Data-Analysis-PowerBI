@@ -68,6 +68,7 @@ This project focuses on analyzing historical product sales quantities, customer 
 - Converting structured business data into meaningful insights.
 
 **Dashboard Preview**
+
 **1.Healthcare Products Analytics**
 ![Healthcare Products Analytics](Images/Healthcare-overview.png)
 
